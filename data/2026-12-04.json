@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 10:30:22",
+  "updated_at": "2026-12-04 10:35:48",
   "stocks": [
     {
       "ticker": "^GSPC",
@@ -648,8 +648,8 @@
       "net_inflow": "-2.9521亿美元（已公布合计）",
       "volume_raw": 10850000000,
       "volume": "108.50亿",
-      "total_assets_raw": 67100000000,
-      "total_assets": "671.0亿",
+      "total_assets_raw": null,
+      "total_assets": "暂无",
       "date": "2026-12-03"
     },
     {
@@ -659,8 +659,8 @@
       "net_inflow": "-5400万美元（已公布合计）",
       "volume_raw": 1090000000,
       "volume": "10.90亿",
-      "total_assets_raw": 8390000000,
-      "total_assets": "83.9亿",
+      "total_assets_raw": null,
+      "total_assets": "暂无",
       "date": "2026-12-03"
     },
     {
@@ -670,8 +670,8 @@
       "net_inflow": "0（已公布合计）",
       "volume_raw": 72980000,
       "volume": "0.73亿",
-      "total_assets_raw": 954910000,
-      "total_assets": "9.55亿",
+      "total_assets_raw": null,
+      "total_assets": "暂无",
       "date": "2026-12-03"
     }
   ],
@@ -708,7 +708,7 @@
     },
     {
       "category": "加密 ETF",
-      "content": "美国现货比特币与以太坊ETF在12月3日已公布合计分别净流出2.9521亿美元和5400万美元，Solana现货ETF净流入为0；相关页面状态仍为Pending，成交与总资产同为已公布合计。",
+      "content": "美国现货比特币与以太坊ETF在12月3日已公布合计分别净流出2.9521亿美元和5400万美元，Solana现货ETF已公布合计净流入为0；相关页面状态仍为Pending，总资产尚无完整口径。",
       "source": "SoSoValue",
       "url": "https://sosovalue.com/assets/etf/us-btc-spot"
     },
