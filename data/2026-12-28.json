@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 10:20:14",
+  "updated_at": "2026-12-28 10:24:07",
   "stocks": [
     {
       "ticker": "^GSPC",
@@ -50,8 +50,8 @@
       "ticker": "^N225",
       "name": "日经 225",
       "type": "指数",
-      "price": 60016.76,
-      "change_pct": -0.38,
+      "price": 60245.04,
+      "change_pct": -0.61,
       "volume": null,
       "market_cap": null,
       "prev_close": null,
@@ -65,8 +65,8 @@
       "ticker": "^HSI",
       "name": "恒生指数",
       "type": "指数",
-      "price": 22475.18,
-      "change_pct": -0.98,
+      "price": 22697.41,
+      "change_pct": 0.46,
       "volume": null,
       "market_cap": null,
       "prev_close": null,
@@ -670,8 +670,8 @@
       "net_inflow": "0.0411亿美元",
       "volume_raw": 33858320,
       "volume": "0.3386亿",
-      "total_assets_raw": 832020000,
-      "total_assets": "8.3202亿",
+      "total_assets_raw": 832030000,
+      "total_assets": "8.3203亿",
       "date": "2026-12-24"
     }
   ],
