@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:19:48",
+  "updated_at": "2026-12-29 10:23:30",
   "stocks": [
     {
       "ticker": "^GSPC",
@@ -648,8 +648,8 @@
       "net_inflow": "已公布合计 0.6970亿美元",
       "volume_raw": 1430255120,
       "volume": "14.3026亿",
-      "total_assets_raw": 55904890000,
-      "total_assets": "559.0489亿",
+      "total_assets_raw": null,
+      "total_assets": "暂无",
       "date": "2026-12-28"
     },
     {
@@ -659,8 +659,8 @@
       "net_inflow": "已公布合计 -0.0970亿美元",
       "volume_raw": 335174117,
       "volume": "3.3517亿",
-      "total_assets_raw": 7764770000,
-      "total_assets": "77.6477亿",
+      "total_assets_raw": null,
+      "total_assets": "暂无",
       "date": "2026-12-28"
     },
     {
@@ -670,8 +670,8 @@
       "net_inflow": "0亿美元",
       "volume_raw": 19313670,
       "volume": "0.1931亿",
-      "total_assets_raw": 829640000,
-      "total_assets": "8.2964亿",
+      "total_assets_raw": null,
+      "total_assets": "暂无",
       "date": "2026-12-28"
     }
   ],
